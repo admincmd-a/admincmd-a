@@ -9,6 +9,7 @@
 - 技术栈主要在前端，其次是Windows应用开发，在其次是后端
 - 主要经营语言：JavaScript、CSS、HTML、Astro，以及引出的 Pug 语言(排名不分先后)
 - 次要经营语言：Java、VB、TypeScript、C++、C#、Bash、PowerShell(排名不分先后)
+- 目前正在学习：Rust、Vue.js、~~高中数学、高中物理、高中化学、高中地理~~
 - 喜欢二次元音乐，喜欢听 Vocaloid，所以喜欢 *洛天依、Miku、乐正绫*
 - ACGN
 - 怎么入的 V 这个坑忘了，听的第一首V曲是千本樱
