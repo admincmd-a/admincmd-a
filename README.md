@@ -2,7 +2,7 @@
 *我现在有个问题* -->
 # AdminCmd
 
-<div align="center"><i> / Vocaloid / Minecraft / ~~初中牲~~ 高一牲 / <a href="https://www.16personalities.com/ch/infp-人格">INFP-T</a> / </i></div>
+<div align="center"><i> / Vocaloid / Minecraft / <del>初中牲</del> 高一牲 / <a href="https://www.16personalities.com/ch/infp-人格">INFP-T</a> / </i></div>
 
 
 ## 简介
